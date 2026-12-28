@@ -68,6 +68,13 @@ The shared vocabulary is **objects · properties · events · actions · relatio
 
 See the [0.1.6 release notes](docs/WORKSHOP-0.1.6.md) for precise implementation boundaries and device acceptance procedures. The preview is not a universal Android compiler or a complete visual programming language.
 
+## Example projects
+
+- [**My Paint 2.O**](examples/My-Paint-2.O.workshop.json) — independently authored by Alexandria within Workshop; a full-screen drawing app with adjustable brush size, five colors, Save and Clear. Import the editable JSON to inspect its four objects and four event rules, run it, modify it or export an independent APK.
+- [**Inventory**](examples/Inventory-0.1.6.workshop.json) — demonstrates records, expressions and reusable behaviors.
+
+Download the project JSON and import it into Workshop. These are editable examples, not required application templates.
+
 ## From project to independent application
 
 1. Create a blank project or choose an optional starter.
