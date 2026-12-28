@@ -29,7 +29,7 @@ jobs:
                       if i.filename == '.gitignore':
                           data = data + b'\n' + p.read_bytes()
                       else:
-                          raise ValueError('Existing file conflict: ' + i.filename)
+                          print('Replacing existing file with archived version:', i.filename)
                   files.append((i, p, data))
               for i, p, data in files:
                   p.parent.mkdir(parents=True, exist_ok=True)
